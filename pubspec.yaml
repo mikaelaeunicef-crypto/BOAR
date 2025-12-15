@@ -1,0 +1,70 @@
+name: boar
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.4
+  provider: ^6.0.5
+  cupertino_icons: ^1.0.8
+  file_picker: ^10.3.7
+  shared_preferences: ^2.2.2
+  pdf_text: ^0.5.0
+  url_launcher: ^6.3.0
+  flutter_pdfview: ^1.2.5
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/cct.png
+    - assets/images/scs.png
+    - assets/images/arch.png
+    - assets/images/name.png
+    - assets/images/nameblack.png
+    - assets/images/developers_banner.png
+    - assets/avatars/b-1.png
+    - assets/avatars/b-2.png
+    - assets/avatars/b-3.png
+    - assets/avatars/b-4.png
+    - assets/avatars/g-1.png
+    - assets/avatars/g-2.png
+    - assets/avatars/g-3.png
+    - assets/avatars/g-4.png
+    - assets/weathers/3d_cct.png
+    - assets/weathers/cloudy.png
+    - assets/weathers/rainy.png
+    - assets/weathers/sunny.png
+    - assets/weathers/thunder.png
+    - assets/us/dev1.jpg
+    - assets/us/dev2.jpg
+    - assets/us/dev3.png
+    - assets/us/dev4.png
+
+  fonts:
+    - family: Cabin
+      fonts:
+        - asset: assets/fonts/Cabin-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cabin-Bold.ttf
+          weight: 700
